@@ -6,7 +6,7 @@ export const app = express();
 
 app.disable("x-powered-by");
 
-app.get("/health", async (req, res, next) => {
+app.get("/api/health", async (req, res, next) => {
     res.status(200).json({ status: "ok", message: "Servidor activo" });
 });
 
